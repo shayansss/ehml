@@ -4,6 +4,8 @@ This repository accompanies our 2024 paper [Bridging Diverse Physics and Scales 
 
 EHML combines a low-fidelity (LF) finite element simulation with a graph neural network to predict high-fidelity (HF) cartilage responses. We trained the network on paired tissue-scale simulations and evaluated it on a knee model without retraining. Data augmentation improved prediction accuracy in most of the knee-scale comparisons.
 
+![EHML trains a graph neural network on paired tissue simulations and predicts knee cartilage responses without retraining](assets/workflow.png)
+
 ## Citation
 
 If you use this code in your research, please cite our [paper](https://shayansss.github.io/files/2024_06_b.pdf).
